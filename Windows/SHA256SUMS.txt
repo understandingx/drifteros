@@ -1,0 +1,1 @@
+d7efeac4efeb79eaa589d9371a353ad862b8475eac2005c95a7b49871544ccb2  DrifterOS-2.0.20-win-x64.exe
